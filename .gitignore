@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/inventory.db
+backend/demand_model.joblib
+frontend/node_modules/
+frontend/dist/
+.env
